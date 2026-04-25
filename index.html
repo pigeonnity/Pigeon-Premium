@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quote Board</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      margin: 20px;
+      font-size: 2.5rem;
+    }
+
+    .link-bar {
+      margin-bottom: 20px;
+    }
+
+    .link-bar a {
+      text-decoration: none;
+      color: white;
+      background: #ff6b6b;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-size: 1rem;
+      margin: 0 5px;
+      display: inline-block;
+      transition: background 0.2s, transform 0.2s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .link-bar a:hover {
+      background: #ff4b4b;
+      transform: scale(1.05);
+    }
+
+    .player {
+      margin-bottom: 30px;
+    }
+
+    iframe {
+      border-radius: 12px;
+      border: none;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      width: 90%;
+      max-width: 1100px;
+    }
+
+    .quote-box {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 20px;
+      width: 250px;
+      min-height: 120px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .quote-box:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .quote {
+      font-size: 1.1rem;
+      line-height: 1.4;
+    }
+
+    .author {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>PIGEON PREMIUM</h1>
+
+  <div class="link-bar">
+    <a href="https://www.bandlab.com/st_pigeon/albums/17e891d2-38ef-f011-8d4c-000d3a975f2a" target="_blank">Listen Now</a>
+  </div>
+
+  <div class="player">
+    <iframe width="560" height="532"
+      src="https://www.bandlab.com/embed/shout/?id=1dac43c8-d236-4da4-a74a-c94480cfaf84"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="container">
+
+    <div class="quote-box">
+      <div class="quote">"This is the best album I've ever listened to. 10/10"</div>
+      <div class="author">- Pigeonnity</div>
+    </div>
+
+    <div class="quote-box">
+      <div class="quote">"A wise quote would mean, are you really wise if being wise is all that you care about?"</div>
+      <div class="author">- Pijeon</div>
+    </div>
+
+    <div class="quote-box">
+      <div class="quote">"Listen because its the best album of this generation."</div>
+      <div class="author">- Pigeon, the Creator</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
